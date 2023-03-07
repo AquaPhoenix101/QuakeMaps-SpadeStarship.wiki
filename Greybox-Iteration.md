@@ -28,7 +28,8 @@ For this section of the ship, I removed the right ramp entirely in favor of a co
 
 In this area of the map, I desperately needed a landmark as players would get lost and simply linger in this wide open area. The map has been extended further back to compensate for the teleporter room. The red platform that hangs above the players' view can be accessed via the higher set of stairs directly across from the player.
 ***
-**Thematic Architecture**
+**Thematic Architecture:**
+
 While creating my landmarks, I wanted to focus on the space/futuristic theming of the map. This is the reason as to why much of the architecture and combat landmarks have strong edges. Along with this, many of the landmarks blend into much of the maps more sculptural details. At this point in time, my structure and details are completed and I'm ready to begin texturing and lighting for my map. 
 
 ![2 0_Arch](https://user-images.githubusercontent.com/77979791/223569567-55133ccc-b409-4062-8596-073606b1ab97.JPG)
