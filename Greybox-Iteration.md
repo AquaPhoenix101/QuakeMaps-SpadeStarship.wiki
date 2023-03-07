@@ -26,3 +26,5 @@ For this section of the ship, I removed the right ramp entirely in favor of a co
 
 ![2 0_TopShip_Back](https://user-images.githubusercontent.com/77979791/223567857-68149c2a-b4a4-44f8-8365-a79e7e0dbc75.JPG)
 **Spade Starship 2.0 - Back of the Top Ship**
+
+In this area of the map, I desperately needed a landmark as players would get lost and simply linger in this wide open area. The map has been extended further back to compensate for the teleporter room. While it can't be seen in this screenshot, the red platform above the players' view can be accessed via stairs directly across from the player.
