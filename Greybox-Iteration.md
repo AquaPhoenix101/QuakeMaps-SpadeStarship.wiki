@@ -9,3 +9,5 @@ While creating my landmarks, I wanted to focus on the space/futuristic theming o
 
 ![2 0_BottomShip_Front](https://user-images.githubusercontent.com/77979791/223566899-0dfe6d77-4a4a-4c03-8b2c-3922254d2605.JPG)
 **Spade Starship 2.0 - Front of the Bottom Ship**
+
+While the shape of this area is relatively the same, the addition of landmarks on the right and left create a better sense of space instead of having one large open room. Additionally, the center area (where the armor is) is a lower point in the ground compared to the ground beneath the landmarks on the left and right.
