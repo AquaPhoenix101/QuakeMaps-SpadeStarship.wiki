@@ -1,1 +1,1 @@
-filler
+My primary focus after the first round of playtesting was to create clear and enjoyable landmarks for players to navigate. As the map stood in the first iteration it was too large, flat, and generally lacking elements that make for a strong map. Since then, I've filled up the once empty space of the Spade Starships with landmarks that make the top and bottom ships much more distinct; additionally, I've added teleporters to allow players more traversal around the map instead of going through the chokepoint that is the stairs. 
