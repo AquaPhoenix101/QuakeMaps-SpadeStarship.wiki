@@ -19,3 +19,10 @@ While the shape of this area is relatively the same, the addition of landmarks o
 **Spade Starship 2.0 - Front of the Top Ship**
 
 For this section of the ship, I removed the right ramp entirely in favor of a corridor further to the right. Once again, the terrain here is uneven - there is elevation increases via both stairs and the terrain itself going up and down.
+
+***
+![1 0_TopShip_Back](https://user-images.githubusercontent.com/77979791/223567831-3b382784-1fff-4b1f-95f9-f9e5c0222cda.JPG)
+**Spade Starship 1.0 - Back of the Top Ship**
+
+![2 0_TopShip_Back](https://user-images.githubusercontent.com/77979791/223567857-68149c2a-b4a4-44f8-8365-a79e7e0dbc75.JPG)
+**Spade Starship 2.0 - Back of the Top Ship**
