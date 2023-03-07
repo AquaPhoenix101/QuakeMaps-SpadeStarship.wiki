@@ -1,6 +1,5 @@
 My primary focus after the first round of playtesting was to create clear and enjoyable landmarks for players to navigate. As the map stood in the first iteration it was too large, flat, and generally lacking elements that make for a strong map. Since then, I've filled up the once empty space of the Spade Starships with landmarks that make the top and bottom ships much more distinct; additionally, I've added teleporters to allow players more traversal around the map instead of going through the chokepoint that is the stairs. 
 
-While creating my landmarks, I wanted to focus on the space/futuristic theming of the map. This is the reason as to why much of the architecture and combat landmarks have strong edges. Along with this, many of the landmarks blend into much of the maps more sculptural details. At this point in time, my structure and details are completed and I'm ready to begin texturing and lighting for my map. 
 
 ***
 ![1 0_BottomShip_Front](https://user-images.githubusercontent.com/77979791/223566886-37a6ba67-1f97-41da-b925-ed553066c19b.JPG)
@@ -30,9 +29,11 @@ For this section of the ship, I removed the right ramp entirely in favor of a co
 In this area of the map, I desperately needed a landmark as players would get lost and simply linger in this wide open area. The map has been extended further back to compensate for the teleporter room. The red platform that hangs above the players' view can be accessed via the higher set of stairs directly across from the player.
 ***
 **Thematic Architecture**
+While creating my landmarks, I wanted to focus on the space/futuristic theming of the map. This is the reason as to why much of the architecture and combat landmarks have strong edges. Along with this, many of the landmarks blend into much of the maps more sculptural details. At this point in time, my structure and details are completed and I'm ready to begin texturing and lighting for my map. 
 
 ![2 0_Arch](https://user-images.githubusercontent.com/77979791/223569567-55133ccc-b409-4062-8596-073606b1ab97.JPG)
 **An arch for a corridor on the bottom ship**
+
 ![2 0_Teleporter](https://user-images.githubusercontent.com/77979791/223569575-9249f41c-f39d-4ca7-8e29-0dca8d39b116.JPG)
 **The border around one of the 4 teleporters on the map**
 
