@@ -3,7 +3,6 @@ My primary focus after the first round of playtesting was to create clear and en
 While creating my landmarks, I wanted to focus on the space/futuristic theming of the map. This is the reason as to why much of the architecture and combat landmarks have strong edges. Along with this, many of the landmarks blend into much of the maps more sculptural details.
 
 ***
-
 ![1 0_BottomShip_Front](https://user-images.githubusercontent.com/77979791/223566886-37a6ba67-1f97-41da-b925-ed553066c19b.JPG)
 **Spade Starship 1.0 - Front of the Bottom Ship**
 
@@ -11,3 +10,10 @@ While creating my landmarks, I wanted to focus on the space/futuristic theming o
 **Spade Starship 2.0 - Front of the Bottom Ship**
 
 While the shape of this area is relatively the same, the addition of landmarks on the right and left create a better sense of space instead of having one large open room. Additionally, the center area (where the armor is) is a lower point in the ground compared to the ground beneath the landmarks on the left and right.
+
+***
+![1 0_TopShip_Front](https://user-images.githubusercontent.com/77979791/223567297-4bbc3895-4970-40b0-9212-775ab6404816.JPG)
+**Spade Starship 1.0 - Front of the Top Ship**
+
+![2 0_TopShip_Front](https://user-images.githubusercontent.com/77979791/223567352-92bafc7e-925b-40bc-8486-f38e426a3edc.JPG)
+**Spade Starship 2.0 - Front of the Top Ship**
