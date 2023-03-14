@@ -9,3 +9,10 @@ This is an unlit screenshot of the bottom ship. With the use of the light filled
 ***
 
 **Guidance and Orientation**
+
+For the sake of player guidance, the textures I used between the two ships evoke different color themes. The bottom ship containing more reds and greys and the top ship being more blue and yellow. This distinction of color is an attempt to create more distinction between the two ships.
+
+![image](https://user-images.githubusercontent.com/77979791/225121638-0426ce9a-439d-4903-a5ae-aef3a71baece.png)
+![image](https://user-images.githubusercontent.com/77979791/225121734-288243b2-c08e-4beb-b3b2-0c495906ce14.png)
+
+In these pair of screenshots, I'm attempting to follow some of John Romero's best practice rules for texturing. In both screenshots, it's clear to see that different levels of elevation have different textures to show off this difference. In the second, I have a texturing detailing to players that they are on the second level - the same texture is present on the first floor in a similar fashion but instead lets players know they're on the first level. This texture is at the entrance to the stairs that connect the two ships.
