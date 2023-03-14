@@ -4,7 +4,7 @@ For my map, it was my goal to find WAD packs that contained a real industrial an
 
 ![image](https://user-images.githubusercontent.com/77979791/225119439-932dd6f3-7233-45ef-80ca-ba0d082aaf55.png)
 
-This is an unlit screenshot of the bottom ship. 
+This is an unlit screenshot of the bottom ship. With the use of the light filled ceiling, lit up X, and patterned metal floors, I feel that I was able to create a convincing spaceship. While these textures aren't uniformly used through the whole map, the map does use a similar combination of textures to keep the theme consistent across the map.
 
 ***
 
