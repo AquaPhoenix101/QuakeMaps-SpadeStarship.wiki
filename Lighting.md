@@ -10,3 +10,5 @@ In this screenshot, I am positioned in a corridor with cool lighting that transi
 ***
 
 **Guidance and Orientation**
+
+For guidance, I primarily wanted to focus on the teleporters and the lighting within those rooms. Teleporting can be a jarring event for a player that doesn't know the map. Because of this, each teleporter room has a different primary light color to aid player's with their recognition of the area. Along with some subtle lights to guide player's 
