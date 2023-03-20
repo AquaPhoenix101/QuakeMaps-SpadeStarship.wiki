@@ -12,7 +12,7 @@ Going into the next iteration, this is my primary focus to fix. I aim to do this
 
 ***
 
-One thing I've encountered during each of my playtests is the heavy variation of responses to some questions. This was something I hadn't expected, and has made the revision process somewhat frustrating. Without clear responses leaning towards one way or the other, I am without a clear direction of what should/needs to be changed. While at the end of the day the changes are made at my discretion, this factor is annoying nonetheless. Here are a few examples throughout my playtest of across the board responses.
+One thing I've encountered during each of my playtests is the heavy variation of responses to some questions. This was something I hadn't expected, and has made the revision process somewhat frustrating. Without clear responses leaning towards one way or the other, I am without a clear direction of what should/needs to be changed. While at the end of the day the changes are made at my discretion, this factor is annoying nonetheless. Here are a few examples throughout my playtests of across the board responses.
 
 **Playtest 1**
 ![image](https://user-images.githubusercontent.com/77979791/226401291-063024e3-f2d4-4f8a-9fb4-121dd828831a.png)
