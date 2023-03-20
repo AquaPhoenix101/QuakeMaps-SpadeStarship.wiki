@@ -18,9 +18,13 @@ One thing I've encountered during each of my playtests is the heavy variation of
 ![image](https://user-images.githubusercontent.com/77979791/226402391-a528bfc5-4670-4173-989c-ac8286515071.png)
 
 
+***
+
 **Playtest 2**
 ![image](https://user-images.githubusercontent.com/77979791/226402448-89880493-ad5f-4890-ba1b-850bd4598fb1.png)
 
+
+***
 
 **Playtest 3**
 ![image](https://user-images.githubusercontent.com/77979791/226402490-5e60adcd-c180-49dc-93cc-752332602263.png)
