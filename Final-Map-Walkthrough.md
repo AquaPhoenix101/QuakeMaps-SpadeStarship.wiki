@@ -1,7 +1,7 @@
 Version 1.0.0 of the Spade Starships has been released!
 Find it here: https://github.com/AquaPhoenix101/QuakeMaps-SpadeStarship/releases 
 
-Watch a developer walkthrough here:
+Watch a developer walkthrough here: https://youtu.be/uqzYxr9r7BM
 
 ***
 
